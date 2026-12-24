@@ -69,8 +69,9 @@ def make_signal(all_bits: np.ndarray) -> np.ndarray:
 
 if __name__ == "__main__":
     os.makedirs("lab_files", exist_ok=True)
-    for i, message in enumerate(messages, start=1):
+    prefix = f"{chirp_f1 // 1000}-{chirp_f2 // 1000}"
+    for message_name, message in messages.items():
         x = make_signal(make_bits(message))
         x = 0.8 * x / np.max(np.abs(x))         # 80% of full scale, no clipping
-        name = f"lab_files/{setup}_{i}.wav"
+        name = f"lab_files/{prefix}_{message_name}.wav"
         wavfile.write(name, sample_rate, (x * 32767).astype(np.int16))

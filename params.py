@@ -4,9 +4,9 @@ sample_rate = 62500
 
 # setup: (chirp_f1, chirp_f2, tone_freqs)
 setups: dict[str, tuple[int, int, list[int]]] = {
-    "A": (7000, 17000, [8000, 10000, 12000, 14000]),
-    "B": (10000, 20000, [12000, 14000, 16000, 18000]),
-    "C": (15000, 25000, [16000, 18000, 20000, 22000]),
+    "A": (7000, 12000, [8000, 9000, 10000, 11000]),
+    "B": (12000, 17000, [13000, 14000, 15000, 16000]),
+    "C": (7000, 17000, [7500, 10500, 13500, 16500]),
 }
 setup = "A"
 for arg in sys.argv[1:]:
@@ -22,6 +22,19 @@ silence_after_tone = 0.02
 bits_per_packet = 64                # multiple of 8
 silence_between_packets = 0.5
 
-messages: list[str] = ["HELLO WORLD", "PROJECT 7 IS THE BEST"]
+messages: dict[str, str] = {
+    "HELLO": "HELLO WORLD",
+    "PROJECT7": "PROJECT 7 IS THE BEST",
+}
 
 detection_threshold = 0.3
+
+# EXPERIMENTS
+# 1.    Noise only      [X]
+#       Noise only      [X]
+# 2.    baseline of A   [X]
+#       baseline of B   [X]
+#       baseline of C   [X]
+# 3.    HELLO LO        [X]
+#       HELLO MID       [X]
+#       HELLO HI        [X]
