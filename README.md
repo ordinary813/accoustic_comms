@@ -27,7 +27,7 @@ $$s(t) = \sin\left(2\pi\left(f_1 t + \frac{f_2 - f_1}{2T_c}t^2\right)\right)$$
 |---|---|---|---|---|
 | Tone | 0 | 1 | 2 | 3 |
 
-The silence after each tone lets the echoes fade before the next one. One tone and its silence take 30 ms, so the rate is $2 / 0.03 \approx 67$ bits per second.
+The silence after each tone lets the echoes fade before the next one. One tone and its silence take 30 ms, so during the tones the rate is $2 / 0.03 \approx 67$ bits per second. A whole packet, with its chirp, takes 1.06 s, which gives $64 / 1.06 \approx 60$ bits per second. There is also a 0.5 s pause before, between and after the packets, so all of `HELLO` takes 3.6 s, about 35 bits per second.
 
 **Setups.** There are three choices of frequencies:
 
@@ -36,6 +36,17 @@ The silence after each tone lets the echoes fade before the next one. One tone a
 | A | 7 to 12 kHz | 8, 9, 10, 11 kHz |
 | B | 12 to 17 kHz | 13, 14, 15, 16 kHz |
 | C | 7 to 17 kHz | 7.5, 10.5, 13.5, 16.5 kHz |
+
+**Messages.** We sent two messages with every setup:
+
+| Name | Text | Packets | Bits | Symbols (tones) | Length |
+|---|---|---|---|---|---|
+| `HELLO` | HELLO WORLD | 2 | 128 | 64 | 3.6 s |
+| `PROJECT7` | PROJECT 7 IS THE BEST | 3 | 192 | 96 | 5.2 s |
+
+Every character is 8 bits (ASCII), and spaces are added at the end to fill the last packet. For example, `HELLO WORLD` is sent as `HELLO WO` and `RLD` with 5 spaces.
+
+The sound files are named by the chirp's frequencies and the message, so `7-17_HELLO.wav` is `HELLO WORLD` in setup C.
 
 ## The receiver
 
@@ -71,12 +82,14 @@ Create the sound files of setup C (they are saved in `lab_files/`):
 python transmitter.py C
 ```
 
-Play one of them and decode it, with the same setup:
+Send one of them through the water, and record it on the other side. Then play the recording and decode it, with the same setup:
 
 ```
-python play.py lab_files/7-17_HELLO.wav C
+python play.py lab_files/recording.wav C
 ```
 
 It prints the text that each version of the receiver got. Correct characters are green and characters with wrong bits are red. The recording can have any sampling rate. `play.py` works only on Windows.
+
+To try the code without a recording, use the transmitted file itself, for example `lab_files/7-17_HELLO.wav`. It didn't pass through the water, so it has no noise or echoes.
 
 The messages, frequencies and lengths can be changed in `params.py`.
