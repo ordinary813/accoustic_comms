@@ -21,6 +21,7 @@ silence_after_tone = 0.02
 
 bits_per_packet = 64                # multiple of 8
 silence_between_packets = 0.5
+silence_between_messages = 1.0      # only in the --experiment files: extra silence between two messages
 
 messages: dict[str, str] = {
     "HELLO": "HELLO WORLD",

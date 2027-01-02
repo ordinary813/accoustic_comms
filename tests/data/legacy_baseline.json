@@ -1,0 +1,863 @@
+{
+ "note": "Outputs of the ORIGINAL code (commit 57c30ba), recorded before any change. Used by tests/test_legacy.py.",
+ "play_stdout_sha256": {
+  "A_HELLO.wav": "5087170501c131d12ecf96b20c8c16a1b47fc090e0e0431612eb6495ebbbacd4",
+  "A_PROJECT7.wav": "472c1ed4debfee1a587a7ac65f160a4d1dd7573cfe07dbedc7e6f57dddfc968d",
+  "B_HELLO.wav": "669085d8802446e27a35e0f4c5e33b08464bd5e7ac02e4321d11d7cc0f08eee2",
+  "B_PROJECT7.wav": "ba7af93518acaf08a97394211eb541f4099152776410eecc0e90cd0019ceaa13",
+  "C_HELLO.wav": "2c32b4c1e36a98bcb8e23fbc5ad5ed003112b9b5989756a99c88978b163a509e",
+  "C_PROJECT7.wav": "5131580726f5ff98cb510f2f460762027866263bdf76f883f9961ca3ead9628f"
+ },
+ "receiver": {
+  "A": {
+   "12-17_HELLO.wav|km": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "12-17_HELLO.wav|mf": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "12-17_PROJECT7.wav|km": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "12-17_PROJECT7.wav|mf": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "7-12_HELLO.wav|km": {
+    "bits_sha": "d176feb897346377cd0cdb697568f8366de756dee39d9d1fe5578fc1dd7bb4f8",
+    "n": 2,
+    "starts": [
+     31250,
+     128750
+    ]
+   },
+   "7-12_HELLO.wav|mf": {
+    "bits_sha": "d176feb897346377cd0cdb697568f8366de756dee39d9d1fe5578fc1dd7bb4f8",
+    "n": 2,
+    "starts": [
+     31250,
+     128750
+    ]
+   },
+   "7-12_PROJECT7.wav|km": {
+    "bits_sha": "3d23ab7d6da0e6c0e7f595569bdf965f8d4b9554b26f504cbdb46a16c9cdf17f",
+    "n": 3,
+    "starts": [
+     31250,
+     128750,
+     226250
+    ]
+   },
+   "7-12_PROJECT7.wav|mf": {
+    "bits_sha": "3d23ab7d6da0e6c0e7f595569bdf965f8d4b9554b26f504cbdb46a16c9cdf17f",
+    "n": 3,
+    "starts": [
+     31250,
+     128750,
+     226250
+    ]
+   },
+   "7-17_HELLO.wav|km": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "7-17_HELLO.wav|mf": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "7-17_PROJECT7.wav|km": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "7-17_PROJECT7.wav|mf": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "A_HELLO.wav|km": {
+    "bits_sha": "d176feb897346377cd0cdb697568f8366de756dee39d9d1fe5578fc1dd7bb4f8",
+    "n": 2,
+    "starts": [
+     31250,
+     128751
+    ]
+   },
+   "A_HELLO.wav|mf": {
+    "bits_sha": "d176feb897346377cd0cdb697568f8366de756dee39d9d1fe5578fc1dd7bb4f8",
+    "n": 2,
+    "starts": [
+     31250,
+     128751
+    ]
+   },
+   "A_PROJECT7.wav|km": {
+    "bits_sha": "3d23ab7d6da0e6c0e7f595569bdf965f8d4b9554b26f504cbdb46a16c9cdf17f",
+    "n": 3,
+    "starts": [
+     31250,
+     128750,
+     226250
+    ]
+   },
+   "A_PROJECT7.wav|mf": {
+    "bits_sha": "3d23ab7d6da0e6c0e7f595569bdf965f8d4b9554b26f504cbdb46a16c9cdf17f",
+    "n": 3,
+    "starts": [
+     31250,
+     128750,
+     226250
+    ]
+   },
+   "B_HELLO.wav|km": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "B_HELLO.wav|mf": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "B_PROJECT7.wav|km": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "B_PROJECT7.wav|mf": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "C_HELLO.wav|km": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "C_HELLO.wav|mf": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "C_PROJECT7.wav|km": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "C_PROJECT7.wav|mf": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "ambient.wav|km": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "ambient.wav|mf": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "base_A.wav|km": {
+    "bits_sha": "1a2b6827688863311bf029078bdc098eda92d27e20c85a47c91f392722b30e30",
+    "n": 19,
+    "starts": [
+     446914,
+     544414,
+     798165,
+     895665,
+     1149415,
+     1246915,
+     1500666,
+     1598167,
+     1851917,
+     1949416,
+     2203166,
+     2300668,
+     2554418,
+     2651918,
+     2905668,
+     3003169,
+     3256919,
+     3354420,
+     3608171
+    ]
+   },
+   "base_A.wav|mf": {
+    "bits_sha": "1a2b6827688863311bf029078bdc098eda92d27e20c85a47c91f392722b30e30",
+    "n": 19,
+    "starts": [
+     446914,
+     544414,
+     798165,
+     895665,
+     1149415,
+     1246915,
+     1500666,
+     1598167,
+     1851917,
+     1949416,
+     2203166,
+     2300668,
+     2554418,
+     2651918,
+     2905668,
+     3003169,
+     3256919,
+     3354420,
+     3608171
+    ]
+   },
+   "base_A2.wav|km": {
+    "bits_sha": "891a1ee75a7c3f91a7ef29d34e4f1eaf269daa3b448d50ea991cbe08abf435d9",
+    "n": 12,
+    "starts": [
+     1080895,
+     1178394,
+     1275895,
+     1529645,
+     1627146,
+     1724645,
+     1978396,
+     2075897,
+     2173397,
+     2427147,
+     2524648,
+     2622149
+    ]
+   },
+   "base_A2.wav|mf": {
+    "bits_sha": "891a1ee75a7c3f91a7ef29d34e4f1eaf269daa3b448d50ea991cbe08abf435d9",
+    "n": 12,
+    "starts": [
+     1080895,
+     1178394,
+     1275895,
+     1529645,
+     1627146,
+     1724645,
+     1978396,
+     2075897,
+     2173397,
+     2427147,
+     2524648,
+     2622149
+    ]
+   },
+   "base_B.wav|km": {
+    "bits_sha": "46cccc2fc13dfa393b044d6f829875abad8598ffb7a102faf74a79271059e77e",
+    "n": 2,
+    "starts": [
+     23401,
+     120902
+    ]
+   },
+   "base_B.wav|mf": {
+    "bits_sha": "025191db34c38ecc293c37a6e8d0c18f4be3d42f2d37f0b1796f36bd6b20fbfe",
+    "n": 2,
+    "starts": [
+     23401,
+     120902
+    ]
+   },
+   "base_B2.wav|km": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "base_B2.wav|mf": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "base_C.wav|km": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "base_C.wav|mf": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "base_C2.wav|km": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "base_C2.wav|mf": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   }
+  },
+  "B": {
+   "12-17_HELLO.wav|km": {
+    "bits_sha": "d176feb897346377cd0cdb697568f8366de756dee39d9d1fe5578fc1dd7bb4f8",
+    "n": 2,
+    "starts": [
+     31250,
+     128750
+    ]
+   },
+   "12-17_HELLO.wav|mf": {
+    "bits_sha": "d176feb897346377cd0cdb697568f8366de756dee39d9d1fe5578fc1dd7bb4f8",
+    "n": 2,
+    "starts": [
+     31250,
+     128750
+    ]
+   },
+   "12-17_PROJECT7.wav|km": {
+    "bits_sha": "3d23ab7d6da0e6c0e7f595569bdf965f8d4b9554b26f504cbdb46a16c9cdf17f",
+    "n": 3,
+    "starts": [
+     31250,
+     128750,
+     226250
+    ]
+   },
+   "12-17_PROJECT7.wav|mf": {
+    "bits_sha": "3d23ab7d6da0e6c0e7f595569bdf965f8d4b9554b26f504cbdb46a16c9cdf17f",
+    "n": 3,
+    "starts": [
+     31250,
+     128750,
+     226250
+    ]
+   },
+   "7-12_HELLO.wav|km": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "7-12_HELLO.wav|mf": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "7-12_PROJECT7.wav|km": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "7-12_PROJECT7.wav|mf": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "7-17_HELLO.wav|km": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "7-17_HELLO.wav|mf": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "7-17_PROJECT7.wav|km": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "7-17_PROJECT7.wav|mf": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "A_HELLO.wav|km": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "A_HELLO.wav|mf": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "A_PROJECT7.wav|km": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "A_PROJECT7.wav|mf": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "B_HELLO.wav|km": {
+    "bits_sha": "d176feb897346377cd0cdb697568f8366de756dee39d9d1fe5578fc1dd7bb4f8",
+    "n": 2,
+    "starts": [
+     31253,
+     128752
+    ]
+   },
+   "B_HELLO.wav|mf": {
+    "bits_sha": "d176feb897346377cd0cdb697568f8366de756dee39d9d1fe5578fc1dd7bb4f8",
+    "n": 2,
+    "starts": [
+     31253,
+     128752
+    ]
+   },
+   "B_PROJECT7.wav|km": {
+    "bits_sha": "3d23ab7d6da0e6c0e7f595569bdf965f8d4b9554b26f504cbdb46a16c9cdf17f",
+    "n": 3,
+    "starts": [
+     31250,
+     128750,
+     226252
+    ]
+   },
+   "B_PROJECT7.wav|mf": {
+    "bits_sha": "3d23ab7d6da0e6c0e7f595569bdf965f8d4b9554b26f504cbdb46a16c9cdf17f",
+    "n": 3,
+    "starts": [
+     31250,
+     128750,
+     226252
+    ]
+   },
+   "C_HELLO.wav|km": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "C_HELLO.wav|mf": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "C_PROJECT7.wav|km": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "C_PROJECT7.wav|mf": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "ambient.wav|km": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "ambient.wav|mf": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "base_A.wav|km": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "base_A.wav|mf": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "base_A2.wav|km": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "base_A2.wav|mf": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "base_B.wav|km": {
+    "bits_sha": "8f4642773c35586ea01880dbcb8fed25d6c5f2712b246105f669be001e7d2ca1",
+    "n": 5,
+    "starts": [
+     1259558,
+     1357062,
+     1610810,
+     1708312,
+     1962065
+    ]
+   },
+   "base_B.wav|mf": {
+    "bits_sha": "8f4642773c35586ea01880dbcb8fed25d6c5f2712b246105f669be001e7d2ca1",
+    "n": 5,
+    "starts": [
+     1259558,
+     1357062,
+     1610810,
+     1708312,
+     1962065
+    ]
+   },
+   "base_B2.wav|km": {
+    "bits_sha": "67b274a3e9e77421b842acc1ef72f500b0869527c5bc5e60ccc4721b5a8cc599",
+    "n": 13,
+    "starts": [
+     65815,
+     1615340,
+     1712842,
+     1810342,
+     2064093,
+     2161596,
+     2259093,
+     2512846,
+     2610345,
+     2707847,
+     2961593,
+     3059095,
+     3156594
+    ]
+   },
+   "base_B2.wav|mf": {
+    "bits_sha": "67b274a3e9e77421b842acc1ef72f500b0869527c5bc5e60ccc4721b5a8cc599",
+    "n": 13,
+    "starts": [
+     65815,
+     1615340,
+     1712842,
+     1810342,
+     2064093,
+     2161596,
+     2259093,
+     2512846,
+     2610345,
+     2707847,
+     2961593,
+     3059095,
+     3156594
+    ]
+   },
+   "base_C.wav|km": {
+    "bits_sha": "df4f1ff8d9e854a445481c99bf4909d33dd888a95893c2ae9c9b7657949138b4",
+    "n": 3,
+    "starts": [
+     109098,
+     206598,
+     304100
+    ]
+   },
+   "base_C.wav|mf": {
+    "bits_sha": "310f762163816f808ede7b3b2cd8a9a96a0f15d5f5a16692f879c479d9a531b4",
+    "n": 3,
+    "starts": [
+     109098,
+     206598,
+     304100
+    ]
+   },
+   "base_C2.wav|km": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "base_C2.wav|mf": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   }
+  },
+  "C": {
+   "12-17_HELLO.wav|km": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "12-17_HELLO.wav|mf": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "12-17_PROJECT7.wav|km": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "12-17_PROJECT7.wav|mf": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "7-12_HELLO.wav|km": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "7-12_HELLO.wav|mf": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "7-12_PROJECT7.wav|km": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "7-12_PROJECT7.wav|mf": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "7-17_HELLO.wav|km": {
+    "bits_sha": "d176feb897346377cd0cdb697568f8366de756dee39d9d1fe5578fc1dd7bb4f8",
+    "n": 2,
+    "starts": [
+     31250,
+     128750
+    ]
+   },
+   "7-17_HELLO.wav|mf": {
+    "bits_sha": "d176feb897346377cd0cdb697568f8366de756dee39d9d1fe5578fc1dd7bb4f8",
+    "n": 2,
+    "starts": [
+     31250,
+     128750
+    ]
+   },
+   "7-17_PROJECT7.wav|km": {
+    "bits_sha": "3d23ab7d6da0e6c0e7f595569bdf965f8d4b9554b26f504cbdb46a16c9cdf17f",
+    "n": 3,
+    "starts": [
+     31250,
+     128750,
+     226250
+    ]
+   },
+   "7-17_PROJECT7.wav|mf": {
+    "bits_sha": "3d23ab7d6da0e6c0e7f595569bdf965f8d4b9554b26f504cbdb46a16c9cdf17f",
+    "n": 3,
+    "starts": [
+     31250,
+     128750,
+     226250
+    ]
+   },
+   "A_HELLO.wav|km": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "A_HELLO.wav|mf": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "A_PROJECT7.wav|km": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "A_PROJECT7.wav|mf": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "B_HELLO.wav|km": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "B_HELLO.wav|mf": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "B_PROJECT7.wav|km": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "B_PROJECT7.wav|mf": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "C_HELLO.wav|km": {
+    "bits_sha": "d176feb897346377cd0cdb697568f8366de756dee39d9d1fe5578fc1dd7bb4f8",
+    "n": 2,
+    "starts": [
+     31251,
+     128750
+    ]
+   },
+   "C_HELLO.wav|mf": {
+    "bits_sha": "d176feb897346377cd0cdb697568f8366de756dee39d9d1fe5578fc1dd7bb4f8",
+    "n": 2,
+    "starts": [
+     31251,
+     128750
+    ]
+   },
+   "C_PROJECT7.wav|km": {
+    "bits_sha": "3d23ab7d6da0e6c0e7f595569bdf965f8d4b9554b26f504cbdb46a16c9cdf17f",
+    "n": 3,
+    "starts": [
+     31248,
+     128751,
+     226251
+    ]
+   },
+   "C_PROJECT7.wav|mf": {
+    "bits_sha": "3d23ab7d6da0e6c0e7f595569bdf965f8d4b9554b26f504cbdb46a16c9cdf17f",
+    "n": 3,
+    "starts": [
+     31248,
+     128751,
+     226251
+    ]
+   },
+   "ambient.wav|km": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "ambient.wav|mf": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "base_A.wav|km": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "base_A.wav|mf": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "base_A2.wav|km": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "base_A2.wav|mf": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "base_B.wav|km": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "base_B.wav|mf": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "base_B2.wav|km": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "base_B2.wav|mf": {
+    "bits_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n": 0,
+    "starts": []
+   },
+   "base_C.wav|km": {
+    "bits_sha": "2838b2d62f1a810a49e66c6d234108b9f062632e5d83d054a0ebc67940923ac1",
+    "n": 15,
+    "starts": [
+     1175913,
+     1273410,
+     1527163,
+     1624664,
+     1878415,
+     1975915,
+     2229666,
+     2327165,
+     2580916,
+     2678417,
+     2932165,
+     3029667,
+     3283418,
+     3380919,
+     3634667
+    ]
+   },
+   "base_C.wav|mf": {
+    "bits_sha": "2838b2d62f1a810a49e66c6d234108b9f062632e5d83d054a0ebc67940923ac1",
+    "n": 15,
+    "starts": [
+     1175913,
+     1273410,
+     1527163,
+     1624664,
+     1878415,
+     1975915,
+     2229666,
+     2327165,
+     2580916,
+     2678417,
+     2932165,
+     3029667,
+     3283418,
+     3380919,
+     3634667
+    ]
+   },
+   "base_C2.wav|km": {
+    "bits_sha": "8e0e1c89103f0ef1298de36e4e9e610dc4f8df079e728605ffe15c7324e6991b",
+    "n": 14,
+    "starts": [
+     72345,
+     169843,
+     267345,
+     521096,
+     618597,
+     716094,
+     969847,
+     1067348,
+     1164846,
+     1418599,
+     1516099,
+     1613600,
+     1867350,
+     1964850
+    ]
+   },
+   "base_C2.wav|mf": {
+    "bits_sha": "8e0e1c89103f0ef1298de36e4e9e610dc4f8df079e728605ffe15c7324e6991b",
+    "n": 14,
+    "starts": [
+     72345,
+     169843,
+     267345,
+     521096,
+     618597,
+     716094,
+     969847,
+     1067348,
+     1164846,
+     1418599,
+     1516099,
+     1613600,
+     1867350,
+     1964850
+    ]
+   }
+  }
+ },
+ "tx_wav_sha256": {
+  "12-17_HELLO.wav": "94c2874fb1ee9570d2471d05a49425f8cbcdc7e380227c34b69dc5697600e0d7",
+  "12-17_PROJECT7.wav": "4708818445368c806719d979637362f5d5787a3e830cd799c24a40b6fab95bca",
+  "7-12_HELLO.wav": "e151355d5228327e19634f3a428d1b68e7723b7ed1bf6ba21ebbb58e971198c3",
+  "7-12_PROJECT7.wav": "b9872d96e2b91b9faaed7e157b851ef6d24546b7ff3a85142fcdf3cc096a819d",
+  "7-17_HELLO.wav": "c9a670685efa33fab0f74f3bfe45127ba2756330c98f2e51e6e91fb9bc9827f7",
+  "7-17_PROJECT7.wav": "c28dd03e64f9885158a87ac881b7a315b1d0a3a155102e8ba1f9f5b7b4b514fc"
+ }
+}
